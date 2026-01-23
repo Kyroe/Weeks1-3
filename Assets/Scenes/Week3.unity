@@ -659,7 +659,7 @@ MonoBehaviour:
   - {fileID: 1471493198}
   - {fileID: 418531312}
   - {fileID: 458001139}
-  conrolledTrans: []
+  controlledTrans: []
 --- !u!212 &1706302003
 SpriteRenderer:
   m_ObjectHideFlags: 0
