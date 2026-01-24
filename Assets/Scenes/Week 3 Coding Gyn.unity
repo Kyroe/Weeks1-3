@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 43792616}
   - component: {fileID: 43792615}
   m_Layer: 0
-  m_Name: Circle
+  m_Name: clock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -447,7 +447,7 @@ GameObject:
   - component: {fileID: 1406788804}
   - component: {fileID: 1406788805}
   m_Layer: 0
-  m_Name: Square (1)
+  m_Name: hand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -534,7 +534,7 @@ GameObject:
   - component: {fileID: 1474457907}
   - component: {fileID: 1474457906}
   m_Layer: 0
-  m_Name: Square (1)
+  m_Name: hand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
