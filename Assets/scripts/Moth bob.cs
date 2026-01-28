@@ -15,6 +15,7 @@ public class Mothbob : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //set up an animation curve for the bobbing movement of the moths 
         time += Time.deltaTime; 
         if(time > 1)
         {
@@ -24,7 +25,7 @@ public class Mothbob : MonoBehaviour
         progress = bob.Evaluate(time);
 
         Vector2 move = transform.position;
-        move.y += progress; 
+        move.y += progress; //used this instead of transistion.position = new Vector2.one * progress because I need the animation curve to only affect the y value of the moths 
         transform.position = move;
            
     }

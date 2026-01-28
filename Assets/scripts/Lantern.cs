@@ -14,7 +14,7 @@ public class Lantern : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-    
+    // track the lantern to the mouse position 
         Vector3 currMousePos = gameCam.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         currMousePos.z = 0;
         transform.position = currMousePos;

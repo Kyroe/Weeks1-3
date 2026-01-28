@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 
 public class Mothlight2 : MonoBehaviour
 {
+    //REPEAT OF MOTH LIGHT EXPECT PROGRESS INCREASES AND DECREASES ARE OPPOSIITE    
     public Vector2 startPos;
     //end pos is mousePos; 
     public Camera gameCam;
@@ -20,7 +21,8 @@ public class Mothlight2 : MonoBehaviour
         Vector3 mousePos = gameCam.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         mousePos.z = 0;
         transform.position = Vector2.Lerp(startPos, mousePos, progress);
-
+        
+        // instead of increasing when on the mouse is on the left side, increases when its on the right side and vice versa 
         if (mousePos.x > 0)
         {
             progress += Time.deltaTime;

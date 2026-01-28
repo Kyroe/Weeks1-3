@@ -19,20 +19,20 @@ public class MothLIght : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //track the mouse position and use it as the end pos of the moths 
         Vector3 mousePos = gameCam.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         mousePos.z = 0;
-
-     //   progress += Time.deltaTime;
         transform.position = Vector2.Lerp(startPos, mousePos, progress);
 
+        //if mouse position is on the left side of the screen, increase the progress and move the moths towards the end position
         if (mousePos.x < 0)
         {
             progress += Time.deltaTime;
-        }else
+        }else //if mouse position is on the right side of the screen, decrease the progress so the moths move back to their original start positions. 
         {
             progress -= Time.deltaTime;
         }
-
+        // progress value must stay in the range of 0 and 1 so theres no delays when the mouse position enters the correct side -> moths can start moving towards end pos right away
         if (progress < 0)
         {
             progress = 0;
@@ -43,11 +43,6 @@ public class MothLIght : MonoBehaviour
            progress = 1;
             
         }
-
-        //if (mousePos.x > Screen.width/2)
-        //{
-        //    progress *= sideA;
-        //}
 
     }
 }
